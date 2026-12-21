@@ -71,7 +71,8 @@ a{color:inherit}
 .menu button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .menu .n{font-family:var(--f-latin);font-style:italic;color:var(--gold);font-size:18px}
 .menu strong{font-family:var(--f-display);font-weight:400;font-size:25px;line-height:1.2}
-.menu .p{font-size:15px;color:var(--muted);white-space:nowrap}
+.menu .p{font-size:17px;color:var(--ink);white-space:nowrap;direction:ltr;font-family:var(--f-display)}
+.addons{margin-top:18px;font-size:15px;color:var(--muted)}
 .menu .d{grid-column:2/4;color:var(--muted);font-size:16px;margin-top:-2px}
 .menu button:hover strong{color:var(--gold)}
 </style>
@@ -79,6 +80,7 @@ a{color:inherit}
   <div class="eyebrow">Treatments</div>
   <h2 style="margin-top:6px">הטיפולים</h2>
   <ul id="svcList"></ul>
+  <p class="addons">תוספות: צבע ₪10 · הורדת שיער מאזור הפנים ₪20</p>
 </section>
 
 <style>
@@ -177,10 +179,10 @@ const SLOTS = [                      /* taken:true marks a slot as booked */
   {day:"יום חמישי", time:"12:00", taken:false}
 ];
 const SERVICES = [
-  {n:"גבות טבעיות", d:"עיצוב ושיקום גבות לפי מבנה הפנים", price:""},
-  {n:"מיקרובלינג", d:"קבוע גבות בכל השיטות, למראה טבעי", price:""},
-  {n:"הרמת גבות", d:"סידור וקביעת כיוון השיער", price:""},
-  {n:"הרמת ריסים", d:"עיקול טבעי לריסים שלך", price:""},
+  {n:"גבות טבעיות", d:"עיצוב ושיקום גבות טבעיות, כולל שפם", price:"₪70"},
+  {n:"מיקרובלינג", d:"מיקרובלינג ומיקרופיגמנטציה, קבוע גבות", price:"₪1,800"},
+  {n:"הרמת גבות", d:"סידור וקביעת כיוון השיער", price:"₪250"},
+  {n:"הרמת ריסים", d:"עיקול טבעי לריסים שלך", price:"₪300"},
   {n:"קורס והדרכה", d:"הכשרה למעצבות גבות אצל מדריכה מוסמכת", price:""}
 ];
 /* ------------------- */
