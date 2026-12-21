@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>טליה אג'ובל, מעצבת גבות</title>
-<meta name="claude:search" content="דף נחיתה בעברית למעצבת גבות במושב מצליח, בשחור ושנהב עם לוגו גדול. אפשר לבחור טיפול ותור פנוי, ולשלוח הודעת וואטסאפ מוכנה. נראה כמו דף של סטודיו יוקרתי לטיפוח, עם קווים דקים ורווחים גדולים.">
+<meta name="claude:search" content="דף נחיתה בעברית למעצבת גבות במושב מצליח, בגווני בז' וחום חם עם לוגו גדול. אפשר לבחור טיפול ותור פנוי, ולשלוח הודעת וואטסאפ מוכנה. נראה כמו דף של סטודיו יוקרתי לטיפוח, עם קווים דקים ורווחים גדולים.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Frank+Ruhl+Libre:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-/* layout idea: one editorial column on ivory; the logo and a light Hebrew serif headline carry the page; the booking block is a full-width inverted band */
+/* layout idea: one editorial column on warm beige taken from her price list; the logo and a light Hebrew serif headline carry the page; the booking block is a deeper beige band */
 :root{
-  --paper:#f3efe8; --ink:#14110f; --muted:#6f655d; --line:#d8d0c4; --gold:#8e7648;
-  --inv-bg:#14110f; --inv-ink:#f3efe8; --inv-muted:#a79d90; --inv-line:#3a332d; --inv-gold:#c9ae7c;
+  --paper:#f5ebe3; --ink:#4a3329; --muted:#8a6f63; --line:#dcc8bb; --gold:#9c6b5a;
+  --inv-bg:#e8d5ca; --inv-ink:#4a3329; --inv-muted:#7d6358; --inv-line:#cdb3a5; --inv-gold:#8a5848;
   --f-display:"Frank Ruhl Libre","Times New Roman",serif; --f-body:"Assistant",system-ui,sans-serif; --f-latin:"Cormorant Garamond",Georgia,serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#12100e; --ink:#f1ebe2; --muted:#a39889; --line:#2e2823; --gold:#c9ae7c;
-  --inv-bg:#efe9df; --inv-ink:#14110f; --inv-muted:#6f655d; --inv-line:#cfc5b6; --inv-gold:#7b6339; color-scheme:dark;}}
+  --paper:#1f1613; --ink:#f1e3da; --muted:#b59f94; --line:#382924; --gold:#d3a592;
+  --inv-bg:#2c201c; --inv-ink:#f1e3da; --inv-muted:#b59f94; --inv-line:#473630; --inv-gold:#d3a592; color-scheme:dark;}}
 :root[data-theme="dark"]{
-  --paper:#12100e; --ink:#f1ebe2; --muted:#a39889; --line:#2e2823; --gold:#c9ae7c;
-  --inv-bg:#efe9df; --inv-ink:#14110f; --inv-muted:#6f655d; --inv-line:#cfc5b6; --inv-gold:#7b6339; color-scheme:dark;}
+  --paper:#1f1613; --ink:#f1e3da; --muted:#b59f94; --line:#382924; --gold:#d3a592;
+  --inv-bg:#2c201c; --inv-ink:#f1e3da; --inv-muted:#b59f94; --inv-line:#473630; --inv-gold:#d3a592; color-scheme:dark;}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-weight:400;font-size:17px;line-height:1.65}
@@ -81,6 +81,42 @@ a{color:inherit}
   <h2 style="margin-top:6px">הטיפולים</h2>
   <ul id="svcList"></ul>
   <p class="addons">תוספות: צבע ₪10 · הורדת שיער מאזור הפנים ₪20</p>
+</section>
+
+<style>
+.work{padding-top:48px;padding-bottom:16px}
+.work h2,.reviews h2{font-size:34px;line-height:1.15}
+.ph{border:1px dashed var(--line);display:grid;place-items:center;align-content:center;gap:6px;text-align:center;color:var(--muted);font-size:13px;letter-spacing:.04em;padding:10px}
+.ph b{font-family:var(--f-display);font-weight:300;font-size:56px;line-height:1;color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.grid .ph{aspect-ratio:4/5}
+.reviews{padding-top:48px;padding-bottom:16px}
+.rv{display:grid;gap:10px;margin-top:26px}
+.rv .ph{min-height:132px;grid-template-columns:auto 1fr;gap:16px;text-align:right;padding:18px}
+.rv .ph b{font-size:44px}
+.tag{margin-top:14px;font-size:12px;color:var(--muted);letter-spacing:.04em}
+</style>
+<section class="col work" id="work">
+  <div class="eyebrow">Portfolio</div>
+  <h2 style="margin-top:6px">העבודות</h2>
+  <div class="grid">
+    <div class="ph"><b>?</b><span>לפני ואחרי</span></div>
+    <div class="ph"><b>?</b><span>לפני ואחרי</span></div>
+    <div class="ph"><b>?</b><span>מיקרובלינג</span></div>
+    <div class="ph"><b>?</b><span>הרמת ריסים</span></div>
+  </div>
+  <p class="tag">מקום שמור לתמונות. יוחלף בעבודות אמיתיות.</p>
+</section>
+
+<section class="col reviews" id="reviews">
+  <div class="eyebrow">Reviews</div>
+  <h2 style="margin-top:6px">מה אומרות הלקוחות</h2>
+  <div class="rv">
+    <div class="ph"><b>?</b><span>כאן תופיע המלצה אמיתית של לקוחה, למשל צילום מסך מוואטסאפ</span></div>
+    <div class="ph"><b>?</b><span>כאן תופיע המלצה אמיתית של לקוחה, למשל צילום מסך מוואטסאפ</span></div>
+    <div class="ph"><b>?</b><span>כאן תופיע המלצה אמיתית של לקוחה, למשל צילום מסך מוואטסאפ</span></div>
+  </div>
+  <p class="tag">מקום שמור להמלצות. יוחלף בהמלצות אמיתיות.</p>
 </section>
 
 <style>
