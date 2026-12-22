@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&family=Cormorant+Garamond:ital,wght@1,500&family=Frank+Ruhl+Libre:wght@300;400&display=swap" rel="stylesheet">
 <style>
 /* one centred column on warm beige; logo on top, giveaway steps as a checklist, one dark action button */
-:root{--paper:#f5ebe3;--ink:#4a3329;--muted:#8a6f63;--line:#dcc8bb;--gold:#9c6b5a;--card:#fbf4ee;color-scheme:light}
+:root{--paper:#f5ebe3;--ink:#4a3329;--muted:#6e554a;--line:#dcc8bb;--gold:#85523f;--card:#fbf4ee;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--paper:#1f1613;--ink:#f1e3da;--muted:#b59f94;--line:#382924;--gold:#d3a592;--card:#281d19;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Assistant",system-ui,sans-serif;font-size:17px;line-height:1.65}
@@ -27,8 +27,8 @@ h1{font-family:"Frank Ruhl Libre","Times New Roman",serif;font-weight:300;font-s
 <body>
 <main>
   <div class="logo" role="img" aria-label="Talia Ajubel, Eyebrows Artist"></div>
-  <hr>
-  <div class="eyebrow">Giveaway</div>
+  <hr aria-hidden="true">
+  <div class="eyebrow" lang="en">Giveaway</div>
   <h1 id="prizeTitle">הגרלה</h1>
   <p class="lead">האתר החדש בקרוב. עד אז, משתתפות בהגרלה ומקבלות הזדמנות לזכות בטיפול.</p>
   <span class="end" id="endLine"></span>
@@ -50,10 +50,10 @@ h1{font-family:"Frank Ruhl Libre","Times New Roman",serif;font-weight:300;font-s
 .copy button{font:inherit;font-size:14px;padding:0 16px;background:transparent;color:var(--ink);border:1px solid var(--ink);cursor:pointer;min-height:44px}
 </style>
   <ol class="steps">
-    <li><label for="st1"><input type="checkbox" id="st1"><span class="box"></span><span><b>עוקבים אחרי טליה</b><span class="t">באינסטגרם <a href="https://www.instagram.com/talia_ajubel_eyebrows" rel="noopener">@talia_ajubel_eyebrows</a></span></span></label></li>
-    <li><label for="st2"><input type="checkbox" id="st2"><span class="box"></span><span><b>מתייגות חברה</b><span class="t">בפוסט ההגרלה באינסטגרם, בתגובה</span></span></label></li>
+    <li><label for="st1"><input type="checkbox" id="st1"><span class="box" aria-hidden="true"></span><span><b>עוקבים אחרי טליה</b><span class="t">באינסטגרם <a href="https://www.instagram.com/talia_ajubel_eyebrows" rel="noopener">@talia_ajubel_eyebrows</a></span></span></label></li>
+    <li><label for="st2"><input type="checkbox" id="st2"><span class="box" aria-hidden="true"></span><span><b>מתייגות חברה</b><span class="t">בפוסט ההגרלה באינסטגרם, בתגובה</span></span></label></li>
     <li>
-      <label for="st3"><input type="checkbox" id="st3"><span class="box"></span><span><b>משתפות לסטורי</b><span class="t">את הקישור לאתר, ומתייגות את טליה</span></span></label>
+      <label for="st3"><input type="checkbox" id="st3"><span class="box" aria-hidden="true"></span><span><b>משתפות לסטורי</b><span class="t">את הקישור לאתר, ומתייגות את טליה</span></span></label>
       <div class="copy" style="padding:0 16px 16px"><code id="lnk">https://taliaajubel.co.il/?ref=story</code><button type="button" id="cp">העתקה</button></div>
     </li>
   </ol>
@@ -72,7 +72,7 @@ h1{font-family:"Frank Ruhl Libre","Times New Roman",serif;font-weight:300;font-s
   <div class="go">
     <label class="l" for="nm">השם שלך</label>
     <input id="nm" type="text" autocomplete="given-name" placeholder="איך קוראים לך?">
-    <div class="pv" aria-live="polite"><span id="pv"></span></div>
+    <div class="pv" aria-live="off"><span id="pv"></span></div>
     <a class="btn" id="send" href="#" rel="noopener" aria-disabled="true"><span id="sendLbl">לסמן את שלושת השלבים</span><span aria-hidden="true">←</span></a>
     <div class="hint">לפני השליחה, מצרפים בוואטסאפ שלושה צילומי מסך:
       <ol><li>שמופיע שאת עוקבת</li><li>של התיוג בתגובה</li><li>של הסטורי עם הקישור לאתר ותיוג טליה</li></ol>
@@ -82,13 +82,24 @@ h1{font-family:"Frank Ruhl Libre","Times New Roman",serif;font-weight:300;font-s
 <style>
 .foot{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.7}
 .foot nav{display:flex;justify-content:center;gap:26px;font-size:15px;margin-bottom:14px}
-.foot a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.foot a,.a11y a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
 #visits{margin-top:10px;font-size:14px}
 </style>
   <div class="foot">
     <nav><a href="https://wa.me/972506773661" rel="noopener">וואטסאפ</a><a href="https://www.instagram.com/talia_ajubel_eyebrows" rel="noopener">אינסטגרם</a></nav>
     <div>ההגרלה אינה קשורה לאינסטגרם ואינה נתמכת על ידה. הזוכה תיבחר בהגרלה מבין המשתתפות שעמדו בשלושת התנאים.</div>
     <div id="visits" hidden></div>
+<style>
+.a11y{margin-top:16px;text-align:right;font-size:14px}
+.a11y summary{cursor:pointer;color:var(--ink);padding:10px 0;min-height:44px;text-align:center}
+.a11y div{padding:6px 0 0;color:var(--muted);line-height:1.7}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+<details class="a11y"><summary>הצהרת נגישות</summary><div>
+אנחנו משתדלים שהדף יהיה נגיש לכולם: אפשר לנווט בו במקלדת, הוא מותאם לקורא מסך, הטקסט בניגודיות גבוהה, והוא מתאים לתצוגה במובייל ולהגדלת טקסט. האתר המלא עדיין בבנייה, ונמשיך לשפר אותו.<br>
+נתקלת בקושי? כתבי לנו בוואטסאפ <a href="https://wa.me/972506773661" rel="noopener">050-6773661</a> ונטפל בהקדם. רכזת הנגישות: טליה אג'ובל. עודכן: דצמבר 2026.
+</div></details>
+
     <div style="margin-top:10px">מושב מצליח</div>
   </div>
 </main>
@@ -114,6 +125,7 @@ function update(){
   else { a.href = "#"; a.setAttribute("aria-disabled","true"); $("sendLbl").textContent = "לסמן את שלושת השלבים"; }
 }
 document.addEventListener("change", update);
+$("send").addEventListener("click", e => { if ($("send").getAttribute("aria-disabled")==="true") e.preventDefault(); });
 $("nm").addEventListener("input", update);
 $("cp").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText($("lnk").textContent); $("cp").textContent = "הועתק"; }
